@@ -1,0 +1,7 @@
+nav{
+    background-color: #333;
+    }
+
+a:link, a:visited { color: none; text-decoration: none;
+a:hover { color: yellow; text-decoration: underline; }
+a:active { color: red; text-decoration: underline; }
